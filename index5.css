@@ -1,0 +1,292 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+h2 {
+    margin-top: 40px;
+    color: darkblue;
+}
+
+.task1-box {
+    width: 100px;
+    height: 100px;
+    background-color: lightblue;
+    border: 1px solid black;
+    margin: 10px;
+    position: static;
+}
+
+.task2-header,
+.task2-main,
+.task2-footer {
+    position: static;
+    border: 1px solid black;
+    padding: 20px;
+    margin: 10px 0;
+}
+
+.task2-header {
+    background-color: lightblue;
+}
+
+.task2-main {
+    background-color: lightyellow;
+}
+
+.task2-footer {
+    background-color: lightgray;
+}
+
+.task3-box {
+    width: 150px;
+    height: 100px;
+    background-color: lightcoral;
+    border: 1px solid black;
+    position: relative;
+    left: 50px;
+    top: 30px;
+}
+
+.task4-box {
+    width: 100px;
+    height: 100px;
+    background-color: lightgreen;
+    border: 1px solid black;
+    margin: 10px;
+}
+
+.task4-box2 {
+    position: relative;
+    left: 100px;
+    top: 50px;
+}
+
+.task5-card {
+    width: 250px;
+    border: 1px solid black;
+    padding: 20px;
+    text-align: center;
+    background-color: lightyellow;
+}
+
+.task5-card img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    position: relative;
+    top: -20px;
+}
+
+.task6-navbar {
+    background-color: black;
+    color: white;
+    padding: 15px;
+}
+
+.task6-logo {
+    position: relative;
+    left: 20px;
+}
+
+.task7-container {
+    width: 300px;
+    height: 200px;
+    border: 1px solid black;
+    position: relative;
+    background-color: lightgray;
+}
+
+.task7-box {
+    width: 80px;
+    height: 80px;
+    background-color: red;
+    position: absolute;
+    top: 20px;
+    left: 30px;
+}
+
+.task8-cart {
+    position: relative;
+    display: inline-block;
+    padding: 20px;
+    border: 1px solid black;
+}
+
+.task8-badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: red;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 50%;
+}
+
+.task9-id-card {
+    width: 300px;
+    border: 1px solid black;
+    padding: 20px;
+    position: relative;
+    background-color: lightblue;
+}
+
+.task9-id-card img {
+    width: 60px;
+    height: 60px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.task10-gallery {
+    position: relative;
+    display: inline-block;
+}
+
+.task10-gallery img {
+    width: 300px;
+    height: 200px;
+}
+
+.task10-label {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: yellow;
+    padding: 5px;
+    font-weight: bold;
+}
+
+.task11-product-card {
+    width: 250px;
+    border: 1px solid black;
+    padding: 20px;
+    position: relative;
+    background-color: lightyellow;
+}
+
+.task11-offer {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: red;
+    color: white;
+    padding: 5px;
+}
+
+.task12-login-box {
+    width: 300px;
+    position: relative;
+}
+
+.task12-login-box input {
+    width: 100%;
+    padding: 10px;
+    padding-right: 40px;
+}
+
+.task12-icon {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.task13-contact-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}
+
+.task14-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: black;
+    color: white;
+    padding: 15px;
+    z-index: 1000;
+}
+
+.task14-content {
+    margin-top: 70px;
+}
+
+.task15-whatsapp-btn {
+    position: fixed;
+    bottom: 80px;
+    right: 20px;
+    background-color: #25D366;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 20px;
+}
+
+.task16-top-btn {
+    position: fixed;
+    bottom: 140px;
+    right: 20px;
+    background-color: blue;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+}
+
+.task17-navbar {
+    position: sticky;
+    top: 0;
+    background-color: black;
+    color: white;
+    padding: 15px;
+}
+
+.task17-content {
+    height: 300px;
+}
+
+.task18-section {
+    height: 300px;
+    border: 1px solid black;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
+.task18-section-title {
+    position: sticky;
+    top: 0;
+    background-color: yellow;
+    padding: 10px;
+}
+
+.task19-table-container {
+    height: 300px;
+    overflow-y: auto;
+}
+
+.task19-table-container table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.task19-table-container th,
+.task19-table-container td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+.task19-table-container th {
+    position: sticky;
+    top: 0;
+    background-color: lightgray;
+}
